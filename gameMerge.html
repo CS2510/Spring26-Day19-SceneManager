@@ -23,11 +23,13 @@
   <script src="./engine/Vector2.js"></script>
   <script src="./engine/Time.js"></script>
   <script src="./engine/Collisions.js"></script>
+  <script src="./engine/SceneManager.js"></script>
 
   <script src="./engine/components/Transform.js"></script>
   <script src="./engine/components/TextLabel.js"></script>
   <script src="./engine/components/Polygon.js"></script>
   <script src="./engine/components/Collider.js"></script>
+  <script src="./engine/components/RigidBody.js"></script>
 
   <script>
 
@@ -117,7 +119,7 @@
       update() {
         this.timeSinceLastMove += Time.deltaTime
 
-        const blockGameObjects = Engine.currentScene.gameObjects.filter(go => go.name === "Block Game Object")
+        const blockGameObjects = SceneManager.getActiveScene().gameObjects.filter(go => go.name === "Block Game Object")
 
         //Create a new array. This list is made of objects that have two variables.
         //One is a reference to a block game object
@@ -287,7 +289,7 @@
       }
     }
 
-    Engine.currentScene = new MainScene()
+    SceneManager.currentScene = new MainScene()
     Engine.start()
   </script>
 </body>

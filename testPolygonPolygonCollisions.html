@@ -24,11 +24,13 @@
   <script src="./engine/Vector2.js"></script>
   <script src="./engine/Time.js"></script>
   <script src="./engine/Collisions.js"></script>
+  <script src="./engine/SceneManager.js"></script>
 
   <script src="./engine/components/Transform.js"></script>
   <script src="./engine/components/TextLabel.js"></script>
   <script src="./engine/components/Polygon.js"></script>
   <script src="./engine/components/Collider.js"></script>
+  <script src="./engine/components/RigidBody.js"></script>
 
   <script>
 
@@ -100,7 +102,7 @@
 
 
 
-    Engine.currentScene = new MainScene()
+    SceneManager.currentScene = new MainScene()
     Engine.start()
   </script>
 </body>
